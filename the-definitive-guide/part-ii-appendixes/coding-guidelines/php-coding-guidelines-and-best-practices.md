@@ -1,5 +1,3 @@
-# PHP Coding Guidelines & Best Practices 
-
 Coding Standards are an important factor for achieving a high code quality. A common visual style, naming conventions and other technical settings allow us to produce a homogenous code which is easy to read and maintain.
 
 When contributing code to Manapay, you must follow our coding standards. To make a long story short, here is a golden rule: Imitate the existing code.
