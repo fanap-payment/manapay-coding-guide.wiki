@@ -1,6 +1,6 @@
-# Naming Conventions
+## Naming Conventions
 
-# Class Names 
+### Class Names 
 
 Class names are written in [UpperCamelCase](http://en.wikipedia.org/wiki/CamelCase).
 
