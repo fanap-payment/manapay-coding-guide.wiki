@@ -1,3 +1,5 @@
+# The Definitive Guide
+
 ## What Is in This Guide?
 This guided tour gets you started with Manapay by giving step-by-step instructions for joining the development team.
 
