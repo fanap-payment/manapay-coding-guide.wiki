@@ -12,7 +12,7 @@ Be warned that your head will be buzzed with several new concepts. But after you
 * [Javascript Guidelines](Javascript-Guidelines) 
 
 # Resources and References: 
-* [Flow Framework](http://flowframework.readthedocs.io/en/stable/TheDefinitiveGuide/PartV/CodingGuideLines/PHP.html)
+* [Flow Framework](http://flowframework.readthedocs.io/en/stable/TheDefinitiveGuide)
 * [Symfony](https://symfony.com/doc/current/contributing/code/standards.html)
 * [Raywenderlich](https://github.com/raywenderlich/objective-c-style-guide)
 * [Code Style for Contributors](https://source.android.com/source/code-style)
