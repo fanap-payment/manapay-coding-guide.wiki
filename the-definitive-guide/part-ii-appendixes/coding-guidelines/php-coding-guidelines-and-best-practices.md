@@ -1,0 +1,27 @@
+# PHP Coding Guidelines & Best Practices 
+
+Coding Standards are an important factor for achieving a high code quality. A common visual style, naming conventions and other technical settings allow us to produce a homogenous code which is easy to read and maintain.
+
+When contributing code to Manapay, you must follow our coding standards. To make a long story short, here is a golden rule: Imitate the existing code.
+
+Remember that the main advantage of standards is that every piece of code looks and feels familiar.
+
+We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/), [PSR-1](http://www.php-fig.org/psr/psr-1/), [PSR-2](http://www.php-fig.org/psr/psr-2/) and [PSR-4](http://www.php-fig.org/psr/psr-4/) documents.
+
+## Structure
+* Add a single space after each comma delimiter;
+
+## Naming Conventions
+* Use namespaces for all classes;
+
+## Documentation
+* The @package and @subpackage annotations are not used.
+* Group annotations together so that annotations of the same type immediately follow each other, and annotations of a different type are separated by a single blank line;
+
+
+
+
+
+Resources and References: 
+*  http://flowframework.readthedocs.io/en/stable/TheDefinitiveGuide/PartV/CodingGuideLines/PHP.html
+* https://symfony.com/doc/current/contributing/code/standards.html
