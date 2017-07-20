@@ -1,4 +1,3 @@
-# JavaScript Coding Guidelines
 This guideline explains mostly how we want JavaScript code to be formatted; and it does not deal with the User Interface structure.
 
 ## Naming Conventions
