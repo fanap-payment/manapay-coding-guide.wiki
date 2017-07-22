@@ -21,7 +21,7 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 ***
 
 * Copy Composer path in PhpStorm:
-  1. You should copy the result of this commands: `vagrant ssh` , `which composer` to PHP Interpreter
+  1. You should copy the result of this commands: `vagrant ssh`, `which composer` to PHP Interpreter
 
 ### Installing Tools
 
@@ -35,12 +35,15 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 ## Coding Standards
 
 ### Structure
+
 * Add a single space after each comma delimiter;
 
 ### Naming Conventions
+
 * Use namespaces for all classes;
 
 ### Documentation
+
 * The @package and @subpackage annotations are not used.
 * Group annotations together so that annotations of the same type immediately follow each other, and annotations of a different type are separated by a single blank line;
 
