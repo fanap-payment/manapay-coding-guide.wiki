@@ -11,11 +11,10 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 ###  Installing PhpStrom
 
 * Installing PHP Cli:    
-  1. Press `Ctrl` + `shift` + `a`
-  2. Find _*interpreter*_
+  1. Press `Ctrl` + `Shift` + `A`
+  2. Find _**interpreter**_
   3. Edit _CLI Interpreter_ to add new interpreter
-  4. Choose From Docker, Vagrant, Vm, Remote ...
-  5. Choose Vagrant in Remote Section
+  4. Choose `Vagrant` from `Docker, Vagrant, VM, Remote...` in the Remote Section
   
 ![Screenshot](img/cli-interpreter.png)
 
