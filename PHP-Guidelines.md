@@ -12,7 +12,7 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 1. Press Ctrl + shift + a
 2. Find "interpreter"
 3. Edit "Cli Interpreter"
-![1]( https://mega.nz/#!lJ8l1J7Q!9Sx27II8SWAzjVYZYy0c_KSAv4ihVGtZr3mn6KwDpoE)
+https://mega.nz/#!lJ8l1J7Q!9Sx27II8SWAzjVYZYy0c_KSAv4ihVGtZr3mn6KwDpoE
 
 ### Installing Tools
 
