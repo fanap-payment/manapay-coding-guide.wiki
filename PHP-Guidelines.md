@@ -20,7 +20,7 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 1. You should copy the result of this commands => "vagrant ssh , which composer" to PHP Interpreter
 ***
 * Install Plugins:
-> Open Setting in => File->setting Then, find Plugins and install the list in below:
++ Open Setting in => File->setting Then, find Plugins and install the list in below:
 1- .env files support => https://github.com/adelf/idea-php-dotenv-plugin/
 2- laravel plugin     => https://github.com/Haehnchen/idea-php-laravel-plugin
 3- laravel insight    => https://github.com/rentalhost/laravel-insight/releases
