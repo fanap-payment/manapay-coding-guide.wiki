@@ -8,8 +8,11 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 ## Development Environment
 
 ### Installing PhpStrom
-* Installing PHP Cli
-** test
+* Installing PHP Cli :    
+1. Press Ctrl + shift + a
+2. find "interpreter"
+3. edit "Cli Interpreter"
+
 ### Installing Tools
 
 ## Coding Standards
