@@ -16,12 +16,12 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
   3. Edit "Cli Interpreter" to add new interpreter
   4. Choose From Docker, Vagrant, Vm, Remote ...
   5. Choose Vagrant in Remote Section
-  6. ScreenShot => https://mega.nz/#!IMtFVQQR!jPpDyvpNc4vxrs_Rk8LDl6BA7fxFc8iZVXY1OHWMbtk
+  6. ![Screenshot](img/cli-interpreter.png)
 
 ***
 
 * Copy Composer path in PhpStorm:
-  1. You should copy the result of this commands => "vagrant ssh , which composer" to PHP Interpreter
+  1. You should copy the result of this commands: `vagrant ssh` , `which composer` to PHP Interpreter
 
 ### Installing Tools
 
