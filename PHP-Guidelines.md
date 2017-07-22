@@ -25,7 +25,8 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 
 ### Installing Tools
 
-* Install Plugins: Open Setting in `File -> Setting` Then, find Plugins and install the list in below:
+* Install plugins: Open setting in `File -> Setting`
+* Find plugins and install the list in below:
   1. [.env Files Support](https://github.com/adelf/idea-php-dotenv-plugin/)
   2. [Laravel](https://github.com/Haehnchen/idea-php-laravel-plugin)
   3. [Laravel Insight](https://github.com/rentalhost/laravel-insight/releases)
