@@ -11,12 +11,13 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 ###  Installing PhpStrom
 
 * Installing PHP Cli:    
-  1. Press Ctrl + shift + a
+  1. Press `Ctrl` + `shift` + `a`
   2. Find _*interpreter*_
   3. Edit _CLI Interpreter_ to add new interpreter
   4. Choose From Docker, Vagrant, Vm, Remote ...
   5. Choose Vagrant in Remote Section
-  6. ![Screenshot](img/cli-interpreter.png)
+  
+![Screenshot](img/cli-interpreter.png)
 
 ***
 
@@ -25,7 +26,7 @@ We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/
 
 ### Installing Tools
 
-* Install Plugins: Open Setting in => File->setting Then, find Plugins and install the list in below:
+* Install Plugins: Open Setting in `File -> Setting` Then, find Plugins and install the list in below:
   1. [.env Files Support](https://github.com/adelf/idea-php-dotenv-plugin/)
   2. [Laravel](https://github.com/Haehnchen/idea-php-laravel-plugin)
   3. [Laravel Insight](https://github.com/rentalhost/laravel-insight/releases)
