@@ -5,14 +5,21 @@ When contributing code to Manapay, you must follow our coding standards. To make
 Remember that the main advantage of standards is that every piece of code looks and feels familiar.
 
 We follow the standards defined in the [PSR-0](http://www.php-fig.org/psr/psr-0/), [PSR-1](http://www.php-fig.org/psr/psr-1/), [PSR-2](http://www.php-fig.org/psr/psr-2/) and [PSR-4](http://www.php-fig.org/psr/psr-4/) documents.
+## Development Environment
 
-## Structure
+### Installing PhpStrom
+
+### Installing Tools
+
+## Coding Standards
+
+### Structure
 * Add a single space after each comma delimiter;
 
-## Naming Conventions
+### Naming Conventions
 * Use namespaces for all classes;
 
-## Documentation
+### Documentation
 * The @package and @subpackage annotations are not used.
 * Group annotations together so that annotations of the same type immediately follow each other, and annotations of a different type are separated by a single blank line;
 
